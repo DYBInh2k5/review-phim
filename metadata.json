@@ -1,0 +1,5 @@
+{
+  "name": "CineReview AI",
+  "description": "Nền tảng đánh giá phim thông minh tích hợp Gemini để phân tích cảm xúc và gợi ý phim.",
+  "requestFramePermissions": []
+}
